@@ -77,3 +77,11 @@
 | Wang et al., 2025 — [OpenHands: An Open Platform for AI Software Developers as Generalist Agents](https://proceedings.iclr.cc/paper_files/paper/2025/file/a4b6ad6b48850c0c331d1259fc66a69c-Paper-Conference.pdf) | [`sem6/2407.16741-openhands/admission.ipynb`](sem6/2407.16741-openhands/admission.ipynb) |
 | Merrill et al., 2026 — [Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces](https://arxiv.org/abs/2601.11868v1) | [`sem6/2601.11868-terminal-bench/admission.ipynb`](sem6/2601.11868-terminal-bench/admission.ipynb) |
 | Liu et al., 2025 — [DataSentinel: A Game-Theoretic Detection of Prompt Injection Attacks](https://arxiv.org/abs/2504.11358v4) | [`sem6/2504.11358-datasentinel/admission.ipynb`](sem6/2504.11358-datasentinel/admission.ipynb) |
+
+## Семинар 8
+
+| Статья | Допуск |
+|---|---|
+| Lamprou et al., 2026 — [Controlling Opaque-Component Effects with Semisolates and Try](https://www.usenix.org/system/files/osdi26-lamprou.pdf) | [`sem8/osdi26-try/admission.ipynb`](sem8/osdi26-try/admission.ipynb) |
+| Kang et al., 2026 — [ThunderAgent: A Fast, Simple, and Program-Aware Agentic Inference System](https://raw.githubusercontent.com/mlresearch/v306/main/assets/kang26j/kang26j.pdf) | [`sem8/2602.13692-thunderagent/admission.ipynb`](sem8/2602.13692-thunderagent/admission.ipynb) |
+| Srinivasan et al., 2026 — [Aligning AI Teams](https://arxiv.org/pdf/2611.17820v1) | [`sem8/2611.17820-aligning-ai-teams/admission.ipynb`](sem8/2611.17820-aligning-ai-teams/admission.ipynb) |
